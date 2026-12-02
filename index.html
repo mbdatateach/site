@@ -170,17 +170,17 @@
 
 <aside>
 <!-- ===== Постер афиши в сайдбаре ===== -->
-<!--
+
 <dd>
 <article class="afisha-poster">
-  <div class="afisha-poster-head">Открываем регистрацию на турнир по CS2!</div>
-  <img src="афиша.png" id="afishaPosterImg"
-       alt="Афиша: Киберлига РАНХиГС — открытый кибертурнир по Counter-Strike 2, 18+">
-  <a href="https://vk.ru/cyber_57" target="_blank" class="afisha-poster-btn">
-    ПОДАВАЙ ЗАЯВКУ <br>vk.com/cyber_57
+  <div class="afisha-poster-head">Объявляется конкурс на лучшее студенческое новогоднего оформление</div>
+  <img src="елка.jpg" id="afishaPosterImg"
+       alt="ИТ‑ёлка 2027">
+  <a href="https://vk.ru/wall-139605077_1634" target="_blank" class="afisha-poster-btn">
+    ПОДРОБНОСТИ <br>https://vk.ru/kafedramiit
   </a>
 </dd>
--->
+
 
 <!--
   <dt><font size="5">10.12.2023</font></dt>
@@ -399,7 +399,7 @@ document.addEventListener('DOMContentLoaded', () => {
   var img = document.getElementById('afishaPosterImg');
   var lb = document.createElement('div');
   lb.id = 'afishaLightbox';
-  lb.innerHTML = '<img src="афиша.png" alt="Афиша: Киберлига РАНХиГС">';
+  lb.innerHTML = '<img src="елка.jpg" alt="Афиша: ИТ‑ёлка 2027">';
   document.body.appendChild(lb);
 
   img.addEventListener('click', function () { lb.classList.add('open'); });
